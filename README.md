@@ -54,6 +54,17 @@ No. You pay only the difference, because Studio includes Pro.
 **On how many computers can I use Studio?**
 On 2 computers.
 
+## Browse pages
+
+- [PDF to audio](https://alltoaudiobook.com/pdf-to-audio)
+- [PDF to MP3](https://alltoaudiobook.com/pdf-to-mp3)
+- [Listen to a PDF](https://alltoaudiobook.com/read-pdf-aloud)
+- [Kokoro TTS online](https://alltoaudiobook.com/kokoro-tts-online)
+- [PDF to audio on Mac](https://alltoaudiobook.com/pdf-to-audio-mac)
+- [PDF to audio on Windows](https://alltoaudiobook.com/pdf-to-audio-windows)
+- [Listen on iPhone](https://alltoaudiobook.com/listen-on-iphone)
+- [Best PDF to MP3 converters](https://alltoaudiobook.com/best-pdf-to-mp3-converters)
+
 ## Problems and suggestions
 
 If something does not work, or you have an idea for the website or Studio, please [open an issue](https://github.com/lailapsstudio/all-to-audiobook-releases/issues/new) in this repository. Tell us whether you use the website or Studio, and which version of Studio you have. You can also write to info@alltoaudiobook.com.
