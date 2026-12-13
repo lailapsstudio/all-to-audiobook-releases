@@ -1,70 +1,53 @@
-# All to Audiobook
+# All to Audiobook Studio
 
-All to Audiobook turns the books and documents you already have into audiobook files you keep.
+Make a chaptered audiobook on your Mac or Windows PC. Open a DRM-free EPUB, a PDF with selectable text, a Word document (.docx), a text file or Markdown. Studio reads it on your computer and saves one M4B with a cover and chapter markers, or a separate MP3 for each chapter.
 
-This repository has the downloads for All to Audiobook Studio, the desktop app for Mac and Windows. The website is at [alltoaudiobook.com](https://alltoaudiobook.com/?utm_source=github&utm_medium=community&utm_campaign=launch).
+[Download for Mac](https://github.com/lailapsstudio/all-to-audiobook-releases/releases/latest/download/All-to-Audiobook-Studio-mac-arm64.zip) · [Get it on Windows](https://apps.microsoft.com/detail/9PKCWMSQR02R) · [All versions and standalone installers](https://github.com/lailapsstudio/all-to-audiobook-releases/releases)
 
-## Two ways to use it
+Sign in to try 30 minutes of narration in the app. A one-time Studio purchase unlocks export and continued conversion, covers two computers and includes Web Pro. If you already have Pro, you pay the difference.
 
-The website reads EPUB, PDF, DOCX, TXT and Markdown files in your browser, in English. Studio is a desktop app for Mac and Windows. It makes the audio on your own computer, in 5 languages, and it can give each character a voice of their own.
+## Which voice would you listen to for a whole novel?
 
-### The website
+Try Alice reading Jane Austen’s *Pride and Prejudice*. Jump from the opening to the final chapter and back. We made these excerpts separately in Studio 1.3.0 with the same UK voice at normal speed.
 
-Open an ebook, PDF or document, pick a chapter to start from, choose a voice, and listen. Your file is never uploaded.
+| Listen to the MP3 | Scene |
+| --- | --- |
+| [Chapter 1 · 19 seconds](https://raw.githubusercontent.com/lailapsstudio/all-to-audiobook-releases/main/samples/austen-studio-opening-e744d6e00ceb.mp3) | Austen’s opening observation about marriage |
+| [Chapter 31 · 8 seconds](https://raw.githubusercontent.com/lailapsstudio/all-to-audiobook-releases/main/samples/austen-studio-rosings-18e218975c88.mp3) | Colonel Fitzwilliam at the parsonage |
+| [Chapter 61 · 11 seconds](https://raw.githubusercontent.com/lailapsstudio/all-to-audiobook-releases/main/samples/austen-studio-pemberley-dc75c1f0c331.mp3) | Mr. Bennet visits Pemberley |
 
-- Free makes up to three hours of audio, once per account, as MP3 files.
-- Pro has no length limit and makes one M4B audiobook with chapters and a cover. It adds 11 voices, the footnote and caption choices, and a pronunciation list.
-- Your files, text and audio stay on your computer. The page never uploads them.
+[Read along with all five clips](samples/README.md) · [Explore Studio](https://alltoaudiobook.com/studio?utm_source=github&utm_medium=community&utm_campaign=studio_readme)
 
-### Studio
+## Give the Bennets different voices
 
-All to Audiobook Studio is the desktop app for Mac and Windows. It makes the audio on your own computer, in 5 languages with 21 voices.
+[Hear the narrator and both characters](https://raw.githubusercontent.com/lailapsstudio/all-to-audiobook-releases/main/samples/austen-studio-invitation-b9b38de02a41.mp3). Alice reads the narration, Tessa plays Mrs. Bennet and Graham plays Mr. Bennet.
 
-- **Your own voice:** Add an audio file of you reading, with at least 10 seconds of speech, and Studio makes a voice from it. Use only your own voice or the voice of someone who agreed.
-- **A voice for each character:** Give each character in a book a voice of their own, up to 8 in a book. The narrator reads the rest.
-- **Check and fix passages:** Studio listens to each passage it makes and marks the ones with missing words, so you know which to hear again. Change the speed, the pause or the voice of any passage, or make it again.
-- **Audiobook files:** Export one M4B audiobook with chapters and a cover, or one MP3 file for each chapter. The volume is even across all chapters.
-- **Books and documents:** Open an EPUB, PDF, DOCX, TXT or Markdown file. Studio finds the chapters, and an EPUB brings its title, author and cover.
+In [the next exchange](https://raw.githubusercontent.com/lailapsstudio/all-to-audiobook-releases/main/samples/austen-studio-bennet-147282c99d0c.mp3), Mr. Bennet asks two short questions. If both sides of a conversation sound like the same person, select each question and set **Character** to **Mr. Bennet**. Graham reads the questions. Tessa keeps both answers.
 
-Studio includes Pro and the desktop app for Mac and Windows.
+Studio supports up to eight characters plus a narrator. Its local word check flags passages that might be missing words. Listen back, change the voice or timing, or choose **Make again** for a single passage.
 
-## Prices
+## Take the book with you
 
-Free is $0. Pro is $19 once at launch, then $29. Studio is $49 at launch, then $69. There is no subscription.
+For a novel, [open the EPUB](https://alltoaudiobook.com/epub-to-audiobook) and check its chapter list. Export a chaptered M4B, open it in a compatible audiobook player and choose Chapter 2 from the contents. For a class reading, [save the assigned PDF chapter as an MP3](https://alltoaudiobook.com/pdf-to-mp3).
 
-See [alltoaudiobook.com](https://alltoaudiobook.com/?utm_source=github&utm_medium=community&utm_campaign=launch) for the current prices.
+[Listen on iPhone](https://alltoaudiobook.com/listen-on-iphone) · [Listen on Android](https://alltoaudiobook.com/listen-on-android) · [PDF to audio](https://alltoaudiobook.com/pdf-to-audio)
 
-## Download Studio
+## What you need
 
-- **Mac:** [All-to-Audiobook-Studio-mac-arm64.zip](https://github.com/lailapsstudio/all-to-audiobook-releases/releases/latest/download/All-to-Audiobook-Studio-mac-arm64.zip). Mac: Apple silicon (M1 or later) with macOS 14 or later.
-- **Windows:** [All-to-Audiobook-Studio-windows-x64.exe](https://github.com/lailapsstudio/all-to-audiobook-releases/releases/latest/download/All-to-Audiobook-Studio-windows-x64.exe). Windows 10 or 11 (64-bit).
+- Mac with Apple silicon and macOS 14 or later, or 64-bit Windows 10 or 11.
+- One initial model download of about 3.85 GB, including the word check, for all five languages.
+- Studio 1.3.0 has 20 built-in voices. English has six American and six British voices. Chinese, French, German and Spanish each have two. You can also use your own recording or a voice you have permission to use.
 
-All versions are on the [Releases](https://github.com/lailapsstudio/all-to-audiobook-releases/releases) page. Each language needs a one-time download the first time you use it.
+If you previously installed only the old English model, download the shared model before your next English conversion. See the [1.3.0 release notes](https://github.com/lailapsstudio/all-to-audiobook-releases/releases/tag/v1.3.0).
 
-**Installing on Windows:** When you open the installer, Windows shows a blue window because it does not know this app yet. Click More info, then click Run anyway.
+## Prefer to listen in your browser?
 
-## Questions
+The [English browser app](https://alltoaudiobook.com/?utm_source=github&utm_medium=community&utm_campaign=launch) offers two free voices, three hours of narration in total per account and chapter MP3s. Web Pro adds ten voices for a total of twelve, a pronunciation list, options for notes and captions, and chaptered M4B export.
 
-**Can I try Studio before I buy?**
-Yes. Download Studio and log in: every account can make 30 minutes of audio free. Get Studio to export your audiobooks.
+We tried voices on fiction and a research paper about emperor penguins when we selected our current [Phonon narrators](https://alltoaudiobook.com/phonon-tts-online). [Compare Heart and Harper on the same passage](https://alltoaudiobook.com/kokoro-vs-phonon#listen). You’ll hear two versions of the web app. The voice and the way we group dialogue with narration both changed.
 
-**I already have Pro. Do I pay the full price?**
-No. You pay only the difference, because Studio includes Pro.
+[How we used Kokoro](https://alltoaudiobook.com/kokoro-tts-online) · [Read a PDF aloud](https://alltoaudiobook.com/read-pdf-aloud) · [Keyboard and screen-reader guide](https://alltoaudiobook.com/accessibility)
 
-**On how many computers can I use Studio?**
-On 2 computers.
+## Help and feedback
 
-## Browse pages
-
-- [PDF to audio](https://alltoaudiobook.com/pdf-to-audio)
-- [PDF to MP3](https://alltoaudiobook.com/pdf-to-mp3)
-- [Listen to a PDF](https://alltoaudiobook.com/read-pdf-aloud)
-- [Kokoro TTS online](https://alltoaudiobook.com/kokoro-tts-online)
-- [PDF to audio on Mac](https://alltoaudiobook.com/pdf-to-audio-mac)
-- [PDF to audio on Windows](https://alltoaudiobook.com/pdf-to-audio-windows)
-- [Listen on iPhone](https://alltoaudiobook.com/listen-on-iphone)
-- [Best PDF to MP3 converters](https://alltoaudiobook.com/best-pdf-to-mp3-converters)
-
-## Problems and suggestions
-
-If something does not work, or you have an idea for the website or Studio, please [open an issue](https://github.com/lailapsstudio/all-to-audiobook-releases/issues/new) in this repository. Tell us whether you use the website or Studio, and which version of Studio you have. You can also write to info@alltoaudiobook.com.
+[Open an issue](https://github.com/lailapsstudio/all-to-audiobook-releases/issues/new) or write to info@alltoaudiobook.com. Tell us which app and version you use. Please leave private documents out of public issues.
