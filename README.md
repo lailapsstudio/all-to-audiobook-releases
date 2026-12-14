@@ -26,6 +26,8 @@ In [the next exchange](https://raw.githubusercontent.com/lailapsstudio/all-to-au
 
 Studio supports up to eight characters plus a narrator. Its local word check flags passages that might be missing words. Listen back, change the voice or timing, or choose **Make again** for a single passage.
 
+![Studio 1.3.0 sample project showing the selected question, Mr. Bennet assigned to Graham and the Make again control](samples/studio-book-130.png)
+
 ## Take the book with you
 
 For a novel, [open the EPUB](https://alltoaudiobook.com/epub-to-audiobook) and check its chapter list. Export a chaptered M4B, open it in a compatible audiobook player and choose Chapter 2 from the contents. For a class reading, [save the assigned PDF chapter as an MP3](https://alltoaudiobook.com/pdf-to-mp3).
@@ -36,7 +38,7 @@ For a novel, [open the EPUB](https://alltoaudiobook.com/epub-to-audiobook) and c
 
 - Mac with Apple silicon and macOS 14 or later, or 64-bit Windows 10 or 11.
 - One initial model download of about 3.85 GB, including the word check, for all five languages.
-- Studio 1.3.0 has 20 built-in voices. English has six American and six British voices. Chinese, French, German and Spanish each have two. You can also use your own recording or a voice you have permission to use.
+- Studio 1.3.0 has 20 built-in voices. English has [six American and six British voices](samples/studio-voices-130.png). Chinese, French, German and Spanish each have two. You can also use your own recording or a voice you have permission to use.
 
 If you previously installed only the old English model, download the shared model before your next English conversion. See the [1.3.0 release notes](https://github.com/lailapsstudio/all-to-audiobook-releases/releases/tag/v1.3.0).
 
@@ -44,9 +46,11 @@ If you previously installed only the old English model, download the shared mode
 
 The [English browser app](https://alltoaudiobook.com/?utm_source=github&utm_medium=community&utm_campaign=launch) offers two free voices, three hours of narration in total per account and chapter MP3s. Web Pro adds ten voices for a total of twelve, a pronunciation list, options for notes and captions, and chaptered M4B export.
 
-We tried voices on fiction and a research paper about emperor penguins when we selected our current [Phonon narrators](https://alltoaudiobook.com/phonon-tts-online). [Compare Heart and Harper on the same passage](https://alltoaudiobook.com/kokoro-vs-phonon#listen). You’ll hear two versions of the web app. The voice and the way we group dialogue with narration both changed.
+How does a voice handle a page of dialogue? What about the long sentences in a research paper? We keep trying voices on both. When we chose the twelve English voices for [Gradium Phonon 31M in our browser app](https://alltoaudiobook.com/phonon-tts-online), our reading list included fiction and a paper about emperor penguins. [Compare Heart and Harper on the same passage](https://alltoaudiobook.com/kokoro-vs-phonon#listen). You’ll hear two versions of the web app. The voice and the way we group dialogue with narration both changed.
 
 [How we used Kokoro](https://alltoaudiobook.com/kokoro-tts-online) · [Read a PDF aloud](https://alltoaudiobook.com/read-pdf-aloud) · [Keyboard and screen-reader guide](https://alltoaudiobook.com/accessibility)
+
+[PDF to audio on Mac](https://alltoaudiobook.com/pdf-to-audio-mac) · [PDF to audio on Windows](https://alltoaudiobook.com/pdf-to-audio-windows) · [Compare PDF to MP3 converters](https://alltoaudiobook.com/best-pdf-to-mp3-converters)
 
 ## Help and feedback
 
