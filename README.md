@@ -28,11 +28,15 @@ Studio supports up to eight characters plus a narrator. Its local word check fla
 
 ![Studio 1.3.0 sample project showing the selected question, Mr. Bennet assigned to Graham and the Make again control](samples/studio-book-130.png)
 
-## Take the book with you
+## Try a complete two-chapter book
 
-For a novel, [open the EPUB](https://alltoaudiobook.com/epub-to-audiobook) and check its chapter list. Export a chaptered M4B, open it in a compatible audiobook player and choose Chapter 2 from the contents. For a class reading, [save the assigned PDF chapter as an MP3](https://alltoaudiobook.com/pdf-to-mp3).
+[Download the original EPUB](https://alltoaudiobook.com/sample.epub) · [Download the finished M4B](https://alltoaudiobook.com/the-lantern-keeper.m4b) (830 KB)
 
-[Listen on iPhone](https://alltoaudiobook.com/listen-on-iphone) · [Listen on Android](https://alltoaudiobook.com/listen-on-android) · [PDF to audio](https://alltoaudiobook.com/pdf-to-audio)
+We used Alice in Studio to narrate both chapters of *The Lantern Keeper* and added a lighthouse cover. Open the M4B in [BookPlayer on iPhone](https://alltoaudiobook.com/listen-on-iphone) or another audiobook player. Choose **The shore** from the chapter list. At **1:14.8** you’ll hear the chapter title, then “Nora took her coat from the hook and stepped outside.”
+
+[Make a chaptered audiobook from your own EPUB](https://alltoaudiobook.com/epub-to-audiobook?utm_source=github&utm_medium=referral&utm_campaign=lantern_keeper) or [save a single PDF chapter as an MP3](https://alltoaudiobook.com/pdf-to-mp3).
+
+[Listen on Android](https://alltoaudiobook.com/listen-on-android) · [PDF to audio](https://alltoaudiobook.com/pdf-to-audio)
 
 ## What you need
 
