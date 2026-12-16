@@ -18,6 +18,17 @@ Try Alice reading Jane Austen’s *Pride and Prejudice*. Jump from the opening t
 
 [Read along with all five clips](samples/README.md) · [Explore Studio](https://alltoaudiobook.com/studio?utm_source=github&utm_medium=community&utm_campaign=studio_readme)
 
+## Listen in four more languages
+
+A child unfolds a paper boat and finds a question written inside. Pick a language to hear two Studio voices read the first chapter of *The Paper Boat*. Each page also has the original EPUB and a two-chapter M4B read by the first voice listed below.
+
+| Listen and read along | Compare voices | Jump to chapter 2 in the M4B |
+| --- | --- | --- |
+| [简体中文 · 纸船](https://alltoaudiobook.com/zh-hans/studio?utm_source=github&utm_medium=referral&utm_campaign=paper_boat_zh#listen) | 云舒 / 林川 | 回信 · 0:12.5 |
+| [Deutsch · Das Papierboot](https://alltoaudiobook.com/de/studio?utm_source=github&utm_medium=referral&utm_campaign=paper_boat_de#listen) | Clara / Felix | Die Antwort · 0:09.3 |
+| [Español · El barco de papel](https://alltoaudiobook.com/es/studio?utm_source=github&utm_medium=referral&utm_campaign=paper_boat_es#listen) | Lucía / Mateo | La respuesta · 0:10.0 |
+| [Français · Le bateau en papier](https://alltoaudiobook.com/fr/studio?utm_source=github&utm_medium=referral&utm_campaign=paper_boat_fr#listen) | Camille / Julien | La réponse · 0:10.6 |
+
 ## Give the Bennets different voices
 
 [Hear the narrator and both characters](https://raw.githubusercontent.com/lailapsstudio/all-to-audiobook-releases/main/samples/austen-studio-invitation-b9b38de02a41.mp3). Alice reads the narration, Tessa plays Mrs. Bennet and Graham plays Mr. Bennet.
